@@ -1,0 +1,10 @@
+import bpy,os
+print("Blender",bpy.app.version_string)
+print("Objects",len(bpy.data.objects))
+for o in bpy.data.objects: print(o.type,o.name,"parent_bone=",o.parent_bone if o.parent else "")
+arm=bpy.data.objects.get("RIG_Human")
+if arm: print("Bones",len(arm.data.bones),[b.name for b in arm.data.bones])
+print("Actions",[(a.name,tuple(a.frame_range)) for a in bpy.data.actions])
+head=bpy.data.objects.get("Head")
+if head and head.data.shape_keys: print("ShapeKeys",[k.name for k in head.data.shape_keys.key_blocks])
+print("Materials",[m.name for m in bpy.data.materials])

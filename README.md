@@ -20,3 +20,8 @@ Three.js/TypeScript, OpenStreetMap/Overture map data, Blender models, Rapier/Jol
 
 ## Roadmap
 Edappally/Kochi perfect slice first, then Kochi districts, then Kerala district by district. Daily updates.
+
+## Update 2026-12-31
+- Kerala Life Game Space: character creator (photo upload on-device), mundu back-drape fix, GLB character slot, realistic movement/stamina, no Spider-Man climbing.
+- Project Human Blender attempt in `project-human/` (scripts + validation). Current procedural character is NOT photoreal / not likeness-verified and is not set as game character yet; clear front/side/full-body photos needed.
+- Binary .blend/.glb/renders are not in this text snapshot push.
